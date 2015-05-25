@@ -9,3 +9,5 @@
 ## Download
 1. Move to a convenient working directory
 2. Use: `git clone https://github.com/andrea-celentano/BDXEventGenerator/`
+3. When the download is done, if you type `ls` you should see the following directory structure:
+`AprimeAlAlpha1  clean.csh  DetectorInteraction  ExRootAnalysis  farm.py  job.csh  README.md  run  singleHost.py  utils.py`
